@@ -172,12 +172,13 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
               </thead>
               <tbody>
                 {model.lines.map((l) => {
+                  const extra = `${l.zebra ? ' zebra' : ''}${l.pageBreak ? ' page-break' : ''}`
                   if (l.type === 'weekend') {
                     return <tr key={l.key} className="weekend"><td colSpan={4}>{l.text}</td></tr>
                   }
                   if (l.type === 'closed') {
                     return (
-                      <tr key={l.key} className="holiday">
+                      <tr key={l.key} className={`holiday${extra}`}>
                         <td className="date">{l.a}</td>
                         <td className="wd">{l.b}</td>
                         <td colSpan={2}><span className="closed-tag">{l.text}</span></td>
@@ -186,7 +187,7 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
                   }
                   if (l.type === 'single') {
                     return (
-                      <tr key={l.key} className="single">
+                      <tr key={l.key} className={`single${extra}`}>
                         <td className="date">{l.a}</td>
                         <td className="wd">{l.b}</td>
                         <td colSpan={2} className="single-cell">
@@ -199,7 +200,7 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
                     )
                   }
                   return (
-                    <tr key={l.key}>
+                    <tr key={l.key} className={extra.trim()}>
                       <td className="date">{l.a}</td>
                       <td className="wd">{l.b}</td>
                       {['manha', 'tarde'].map((s) => (

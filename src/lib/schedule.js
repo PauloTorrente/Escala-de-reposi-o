@@ -7,13 +7,11 @@ export const SHIFTS = [
 
 export const ABSENCE_TYPES = [
   'Férias',
-  'Licença',
   'Licença capacitação',
-  'Folga',
+  'Outras licenças',
   'Folga eleitoral',
-  'Afastamento',
-  'Atestado',
-  'Outro',
+  'Saúde',
+  'Outros motivos',
 ]
 
 // tipos de dia especial

@@ -372,7 +372,7 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px v
     color-scheme: light;
   }
   * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  body { background: #fff !important; font-size: 10pt; }
+  body { background: #fff !important; font-size: 12pt; }
   .no-print { display: none !important; }
   .page { padding: 0; max-width: none; }
   .workspace { display: block; }
@@ -394,31 +394,38 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px v
     background: linear-gradient(180deg, rgba(255,255,255,.5) 0, rgba(255,255,255,.1) 50%, transparent 51%), linear-gradient(180deg, #a68bff, #6a48d6);
   }
   .print-head .eyebrow { font-size: 8.5pt; margin: 0; }
-  .print-head h1 { font-size: 13pt; line-height: 1.15; text-transform: none; }
+  .print-head h1 { font-size: 15pt; line-height: 1.15; text-transform: none; }
   .print-head h1 span { color: var(--accent); }
-  .print-head p { margin: 1pt 0 0; font-size: 8.5pt; color: var(--ink-2); }
+  .print-head p { margin: 2pt 0 0; font-size: 10pt; color: var(--ink-2); }
 
   /* ausencias */
   .absent-box { margin: 0 0 8pt; padding: 7pt 10pt; border-radius: 9pt; background: var(--accent-soft); border: 1px solid var(--line-strong); break-inside: avoid; }
-  .absent-box h3 { font-size: 9pt; color: var(--accent); margin-bottom: 3pt; }
-  .absent-cols ul { font-size: 8.5pt; color: var(--ink); }
+  .absent-box h3 { font-size: 11pt; color: var(--accent); margin-bottom: 3pt; }
+  .absent-cols ul { font-size: 10.5pt; color: var(--ink); }
 
   /* tabela */
-  .table-wrap { border: 1px solid var(--line-strong); border-radius: 9pt; overflow: hidden; }
-  .ledger { min-width: 0; font-size: 9pt; }
-  .ledger th { padding: 5pt 8pt; font-size: 7.5pt; color: var(--accent); background: var(--accent-soft); border-bottom: 1px solid var(--line-strong); }
-  .ledger td { padding: 2.5pt 8pt; border-bottom: 1px solid var(--line); }
+  .table-wrap { border: 0; border-radius: 0; overflow: visible; }
+  .ledger { border: 1px solid var(--line-strong); }
+  .ledger th, .ledger td { border-left: 0; border-right: 0; }
+  .ledger { min-width: 0; font-size: 12pt; }
+  .ledger th { padding: 7pt 10pt; font-size: 9.5pt; color: var(--accent); background: var(--accent-soft); border-bottom: 1px solid var(--line-strong); }
+  .ledger td { padding: 6pt 10pt; border-bottom: 1px solid var(--line); }
+  /* dias em cores alternadas, bem de leve */
+  .ledger tr.zebra td { background: #f8f5ff; }
+  /* 3 semanas na frente, o resto no verso */
+  .ledger tr.page-break { break-before: page; }
+  .ledger thead { display: table-header-group; }
   .ledger tr { break-inside: avoid; }
-  .ledger tr.weekend td { padding-block: 3pt; background: var(--surface-2); color: var(--ink-3); font-size: 8.5pt; }
-  .ledger tr.holiday td { padding-block: 3.5pt; background: var(--warm-soft); }
+  .ledger tr.weekend td { padding-block: 4pt; background: #efebf8; color: var(--ink-2); font-size: 10.5pt; }
+  .ledger tr.holiday td { background: var(--warm-soft); }
   .ledger tr.single td { background: var(--accent-soft) !important; }
-  .closed-tag { color: var(--warm); font-size: 9pt; }
+  .closed-tag { color: var(--warm); font-size: 12pt; }
   .slot { margin: 0; padding: 0; min-height: 0; }
   .slot select { display: none; }
   .slot.manual .slot-name::after { content: none; }
 
   /* rodape */
-  .print-foot { display: flex; justify-content: space-between; margin-top: 6pt; font-size: 7.5pt; color: var(--ink-3); }
+  .print-foot { display: flex; justify-content: space-between; margin-top: 6pt; font-size: 9pt; color: var(--ink-3); }
   .print-foot .ex-libris { font-size: 9pt; }
 }
 
