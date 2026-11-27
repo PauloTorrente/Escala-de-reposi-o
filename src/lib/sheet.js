@@ -86,7 +86,7 @@ export function sheetToTSV(model) {
   if (model.subtitle) out.push([model.subtitle])
   out.push([])
   if (model.left.length || model.right.length) {
-    out.push(['Servidores em férias e/ou Licenças'])
+    out.push(['Ausências de servidores'])
     const n = Math.max(model.left.length, model.right.length)
     for (let i = 0; i < n; i++) out.push([model.left[i]?.text || '', '', model.right[i]?.text || ''])
     out.push([])

@@ -8,7 +8,7 @@ const COR = {
   tituloTexto: 'FF3B2A7A',
   cabecalho: 'FF6A48D6',
   borda: 'FFC9BEEB',
-  fimDeSemana: 'FFF4F2FA',
+  fimDeSemana: 'FFFDF1E4', // mesmo fundo dos feriados
   feriado: 'FFFDF1E4',
   feriadoTexto: 'FF9A5A14',
   reduzida: 'FFF0EBFF',
@@ -59,7 +59,7 @@ export function buildYearWorkbook(state, ExcelJS) {
     let r = 3
     ws.mergeCells(`A${r}:D${r}`)
     const ab = ws.getCell(`A${r}`)
-    ab.value = 'Servidores em férias e/ou Licenças'
+    ab.value = 'Ausências de servidores'
     ab.font = fonte({ bold: true, color: { argb: COR.cabecalho } })
     ab.alignment = { horizontal: 'center' }
     r++

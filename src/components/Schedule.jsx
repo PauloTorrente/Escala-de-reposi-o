@@ -157,7 +157,7 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
 
           {absRows > 0 && (
             <div className="absent-box">
-              <h3>Servidores em férias e/ou licenças</h3>
+              <h3>Ausências de servidores</h3>
               <div className="absent-cols">
                 <ul>{model.left.map((a) => <li key={a.id}>{a.text}</li>)}</ul>
                 <ul>{model.right.map((a) => <li key={a.id}>{a.text}</li>)}</ul>
