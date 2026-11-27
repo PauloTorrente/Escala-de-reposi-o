@@ -194,7 +194,7 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
                           {l.row.slots.dia.map((slot) => (
                             <SlotPicker key={slot.key} slot={slot} date={l.row.date} shift="dia" state={state} nameOf={nameOf} onChange={setOverride} />
                           ))}
-                          <span className="single-note no-print">{l.row.reason || 'Escala reduzida'} · dia todo</span>
+                          <span className="single-note no-print">{l.row.reason || 'Recesso de Fim de Ano'} · dia todo</span>
                         </td>
                       </tr>
                     )

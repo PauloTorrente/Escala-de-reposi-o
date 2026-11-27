@@ -138,7 +138,7 @@ export function ClosuresPanel({ state, update }) {
     if (!form.start) return
     const end = form.end && form.end >= form.start ? form.end : form.start
     update((s) => {
-      const fallback = form.kind === 'unico' ? 'Escala reduzida' : 'Sem expediente'
+      const fallback = form.kind === 'unico' ? 'Recesso de Fim de Ano' : 'Sem expediente'
       s.closures.push({ id: uid(), start: form.start, end, reason: form.reason.trim() || fallback, kind: form.kind })
       s.closures.sort((a, b) => a.start.localeCompare(b.start))
     })
@@ -160,7 +160,7 @@ export function ClosuresPanel({ state, update }) {
 
   return (
     <>
-      <TabIntro title="Dias especiais">Feriados e pontos facultativos, ou dias de escala reduzida (uma pessoa só no dia todo, como no fim do ano). Sábado e domingo já ficam de fora.</TabIntro>
+      <TabIntro title="Dias especiais">Feriados e pontos facultativos, ou o Recesso de Fim de Ano (uma pessoa só no dia todo). Sábado e domingo já ficam de fora.</TabIntro>
 
       <button className="btn soft full" onClick={addHolidays}><IconSparkle /> Adicionar feriados nacionais de {year}</button>
 
@@ -168,13 +168,13 @@ export function ClosuresPanel({ state, update }) {
         <div className="span seg full-seg" role="radiogroup" aria-label="Tipo de dia">
           {CLOSURE_KINDS.map((k) => (
             <button type="button" key={k.id} role="radio" aria-checked={form.kind === k.id} className={form.kind === k.id ? 'on' : ''} onClick={() => setForm({ ...form, kind: k.id })}>
-              {k.id === 'fechado' ? 'Sem expediente' : 'Escala reduzida'}
+              {k.id === 'fechado' ? 'Sem expediente' : 'Recesso de Fim de Ano'}
             </button>
           ))}
         </div>
         <label>De<input type="date" value={form.start} onChange={(e) => setForm({ ...form, start: e.target.value })} required /></label>
         <label>Até<input type="date" value={form.end} min={form.start} onChange={(e) => setForm({ ...form, end: e.target.value })} /></label>
-        <label className="span">Motivo<input value={form.reason} onChange={(e) => setForm({ ...form, reason: e.target.value })} placeholder={form.kind === 'unico' ? 'Ex.: Recesso de fim de ano' : 'Ex.: Feriado municipal, ponto facultativo'} /></label>
+        <label className="span">Motivo<input value={form.reason} onChange={(e) => setForm({ ...form, reason: e.target.value })} placeholder={form.kind === 'unico' ? 'Recesso de Fim de Ano' : 'Ex.: Feriado municipal, ponto facultativo'} /></label>
         <button className="btn primary span" type="submit"><IconPlus /> Adicionar</button>
       </form>
 
@@ -185,7 +185,7 @@ export function ClosuresPanel({ state, update }) {
         <ul className="list">
           {list.map((c) => (
             <li key={c.id}>
-              <span className={`stamp ${c.kind === 'unico' ? 'alt' : ''}`} title={c.kind === 'unico' ? 'Escala reduzida' : 'Sem expediente'}>{rangeLabel(c.start, c.end)}</span>
+              <span className={`stamp ${c.kind === 'unico' ? 'alt' : ''}`} title={c.kind === 'unico' ? 'Recesso de Fim de Ano' : 'Sem expediente'}>{rangeLabel(c.start, c.end)}</span>
               <input className="inline-input" value={c.reason} onChange={(e) => update((s) => (s.closures.find((x) => x.id === c.id).reason = e.target.value))} aria-label="Motivo" />
               <button className="icon-btn sm danger" onClick={() => update((s) => (s.closures = s.closures.filter((x) => x.id !== c.id)))} aria-label="Remover"><IconTrash width={16} height={16} /></button>
             </li>

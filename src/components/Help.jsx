@@ -37,7 +37,7 @@ export function HelpDialog({ open, onClose, onSave, onOpen }) {
           <ul>
             <li>Para trocar uma pessoa num dia, clique no nome dela na tabela e escolha outra. Para voltar ao automático, escolha “Automático”.</li>
             <li>A escala vai por semanas completas (de segunda a domingo). Se um mês precisar começar ou terminar em outro dia, use <b>ajustar</b> ao lado do período.</li>
-            <li>No fim do ano, use <b>Feriados → Escala reduzida</b> para os dias com uma pessoa só no dia todo.</li>
+            <li>No fim do ano, use <b>Feriados → Recesso de Fim de Ano</b> para os dias com uma pessoa só no dia todo.</li>
           </ul>
         </section>
 

@@ -17,7 +17,7 @@ export const ABSENCE_TYPES = [
 // tipos de dia especial
 export const CLOSURE_KINDS = [
   { id: 'fechado', label: 'Sem expediente' },
-  { id: 'unico', label: 'Escala reduzida (1 pessoa no dia todo)' },
+  { id: 'unico', label: 'Recesso de Fim de Ano (1 pessoa no dia todo)' },
 ]
 
 export const slotKey = (date, shift, i = 0) => `${date}|${shift}|${i}`
