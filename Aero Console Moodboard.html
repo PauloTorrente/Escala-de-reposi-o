@@ -1,0 +1,550 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Aero Console Moodboard</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;1,600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: uma "tela de canais" do Wii — faixas de vidro empilhadas sobre um céu aqua, cada faixa é um capítulo do brief */
+:root {
+  --sky: #e0f0ff;
+  --sky-2: #ffffff;
+  --ink: #1e293b;
+  --ink-soft: #64748b;
+  --ink-faint: #94a3b8;
+  --aqua: #4ecdc4;
+  --aqua-deep: #1f9e96;
+  --coral: #ff6b6b;
+  --glass: rgba(255, 255, 255, 0.68);
+  --glass-edge: rgba(255, 255, 255, 0.85);
+  --glass-shadow: 0 4px 30px rgba(30, 41, 59, 0.06);
+  --rule: rgba(30, 41, 59, 0.08);
+  --orb-a: rgba(78, 205, 196, 0.22);
+  --orb-b: rgba(255, 107, 107, 0.14);
+  --chip: rgba(255, 255, 255, 0.6);
+
+  --display: 'Quicksand', 'Varela Round', system-ui, sans-serif;
+  --body: 'Nunito', 'Segoe UI', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+
+  --r-lg: 1.5rem;
+  --r-pill: 999px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --sky: #0a1b2b; --sky-2: #0f2438;
+    --ink: #e6f1fb; --ink-soft: #9fb3c8; --ink-faint: #6f859b;
+    --aqua: #5fe0d6; --aqua-deep: #5fe0d6; --coral: #ff8a8a;
+    --glass: rgba(255, 255, 255, 0.06); --glass-edge: rgba(255, 255, 255, 0.14);
+    --glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+    --rule: rgba(255, 255, 255, 0.08);
+    --orb-a: rgba(95, 224, 214, 0.18); --orb-b: rgba(255, 138, 138, 0.12);
+    --chip: rgba(255, 255, 255, 0.07);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --sky: #0a1b2b; --sky-2: #0f2438;
+  --ink: #e6f1fb; --ink-soft: #9fb3c8; --ink-faint: #6f859b;
+  --aqua: #5fe0d6; --aqua-deep: #5fe0d6; --coral: #ff8a8a;
+  --glass: rgba(255, 255, 255, 0.06); --glass-edge: rgba(255, 255, 255, 0.14);
+  --glass-shadow: 0 4px 30px rgba(0, 0, 0, 0.35);
+  --rule: rgba(255, 255, 255, 0.08);
+  --orb-a: rgba(95, 224, 214, 0.18); --orb-b: rgba(255, 138, 138, 0.12);
+  --chip: rgba(255, 255, 255, 0.07);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  background: linear-gradient(180deg, var(--sky) 0%, var(--sky-2) 70%);
+  background-color: var(--sky);
+  color: var(--ink);
+  font-family: var(--body);
+  font-size: 1rem;
+  line-height: 1.6;
+  min-height: 100%;
+  overflow-x: hidden;
+}
+.orbs { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
+.orbs span { position: absolute; border-radius: 50%; filter: blur(80px); }
+.orbs .a { width: 340px; height: 340px; top: -120px; left: -80px; background: var(--orb-a); }
+.orbs .b { width: 280px; height: 280px; bottom: -90px; right: -70px; background: var(--orb-b); }
+
+.wrap {
+  position: relative; z-index: 1;
+  max-width: 1080px; margin: 0 auto;
+  padding: 0 20px;
+  padding-block: 3rem 4rem;
+  display: flex; flex-direction: column; gap: 3.5rem;
+}
+
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; }
+p { margin: 0; }
+.eyebrow {
+  font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.14em;
+  text-transform: uppercase; color: var(--aqua-deep);
+}
+
+/* ---------- Hero ---------- */
+.hero { display: grid; grid-template-columns: 1.3fr 1fr; gap: 2.5rem; align-items: center; }
+.hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.05; font-weight: 700; margin-top: 0.6rem; }
+.hero h1 em { font-style: normal; color: var(--aqua-deep); }
+.hero .lede { color: var(--ink-soft); font-size: 1.1rem; max-width: 52ch; margin-top: 1rem; }
+.hero .quote { margin-top: 1.4rem; font-family: var(--display); font-weight: 600; font-style: italic; color: var(--coral); font-size: 1.15rem; }
+.formula {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin-top: 1.6rem;
+}
+.formula .chip {
+  font-family: var(--display); font-weight: 600; font-size: 0.9rem;
+  background: var(--chip); border: 1px solid var(--glass-edge); border-radius: var(--r-pill);
+  padding: 0.4rem 1rem; backdrop-filter: blur(6px);
+}
+.formula .op { color: var(--ink-faint); font-family: var(--mono); }
+.formula .chip.result { color: var(--aqua-deep); border-color: color-mix(in srgb, var(--aqua) 50%, transparent); }
+
+/* Wii-remote pointer + DS double screen */
+.device { display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.screen {
+  width: min(100%, 300px); aspect-ratio: 4 / 3; max-width: 100%;
+  border-radius: 14px; border: 1px solid var(--glass-edge);
+  background: var(--glass); backdrop-filter: blur(12px); box-shadow: var(--glass-shadow);
+  position: relative; overflow: hidden;
+}
+.screen.top { display: grid; place-items: center; }
+.screen.top .bubble {
+  width: 96px; height: 96px; border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, #ffffff 0 12%, rgba(255,255,255,0.35) 22%, transparent 45%),
+              radial-gradient(circle at 50% 55%, var(--aqua) 0%, color-mix(in srgb, var(--aqua) 40%, transparent) 70%);
+  box-shadow: inset 0 -8px 20px rgba(0,0,0,0.08), 0 10px 30px color-mix(in srgb, var(--aqua) 35%, transparent);
+  animation: float 6s ease-in-out infinite;
+}
+.screen.bottom { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; padding: 12px; }
+.screen.bottom .ch {
+  border-radius: 8px; background: var(--chip); border: 1px solid var(--glass-edge);
+  display: grid; place-items: center; font-family: var(--mono); font-size: 0.62rem; color: var(--ink-soft);
+}
+.screen.bottom .ch.on { color: var(--aqua-deep); border-color: var(--aqua); box-shadow: 0 0 0 3px color-mix(in srgb, var(--aqua) 22%, transparent); }
+.hinge { width: 60%; height: 6px; border-radius: 3px; background: var(--rule); }
+.pointer {
+  position: absolute; width: 26px; height: 26px; right: 22%; bottom: 26%;
+  border: 2px solid var(--aqua); border-radius: 50%; opacity: 0.85;
+}
+.pointer::after { content: ''; position: absolute; inset: 7px; border-radius: 50%; background: var(--sky-2); border: 1px solid var(--aqua); }
+@keyframes float { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-8px) } }
+
+/* ---------- Section frame ---------- */
+section { display: flex; flex-direction: column; gap: 1.4rem; }
+.sec-head { display: flex; flex-direction: column; gap: 0.4rem; max-width: 62ch; }
+.sec-head h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 700; }
+.sec-head p { color: var(--ink-soft); }
+
+.glass {
+  background: var(--glass); backdrop-filter: blur(12px);
+  border: 1px solid var(--glass-edge); border-radius: var(--r-lg);
+  box-shadow: var(--glass-shadow);
+  padding: 1.6rem;
+}
+
+/* ---------- Origens ---------- */
+.origins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.origin { display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
+.origin .era { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-faint); letter-spacing: 0.06em; }
+.origin h3 { font-size: 1.25rem; }
+.origin p { color: var(--ink-soft); font-size: 0.95rem; }
+.origin ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.93rem; }
+.origin li::marker { color: var(--aqua); }
+.origin .took { margin-top: auto; padding-top: 0.9rem; border-top: 1px solid var(--rule); font-size: 0.88rem; }
+.origin .took b { font-family: var(--mono); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--coral); display: block; margin-bottom: 0.2rem; }
+
+/* ---------- Paleta ---------- */
+.palette { display: grid; grid-template-columns: 2fr 1.2fr 1fr 1fr 1fr; gap: 0.8rem; }
+.swatch {
+  display: flex; flex-direction: column; border-radius: 1.1rem; overflow: hidden;
+  border: 1px solid var(--glass-edge); background: var(--glass); box-shadow: var(--glass-shadow);
+  cursor: pointer; text-align: left; font: inherit; color: inherit; padding: 0;
+  transition: transform .2s ease;
+}
+.swatch:hover { transform: translateY(-3px); }
+.swatch:focus-visible { outline: 3px solid var(--aqua); outline-offset: 3px; }
+.swatch .fill { height: 110px; }
+.swatch .meta { padding: 0.8rem 0.9rem; display: flex; flex-direction: column; gap: 0.15rem; }
+.swatch .name { font-family: var(--display); font-weight: 700; font-size: 0.95rem; }
+.swatch .hex { font-family: var(--mono); font-size: 0.78rem; color: var(--ink-soft); }
+.swatch .role { font-size: 0.8rem; color: var(--ink-faint); }
+.swatch.copied .hex { color: var(--aqua-deep); }
+.ratio { display: flex; height: 14px; border-radius: var(--r-pill); overflow: hidden; border: 1px solid var(--glass-edge); }
+.ratio-note { font-size: 0.85rem; color: var(--ink-soft); }
+
+/* ---------- Tipografia ---------- */
+.type { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.type .glass { display: flex; flex-direction: column; gap: 0.8rem; min-width: 0; }
+.specimen-q { font-family: 'Quicksand', sans-serif; font-weight: 700; font-size: clamp(2.2rem, 5vw, 3rem); line-height: 1.05; }
+.specimen-n { font-family: 'Nunito', sans-serif; font-size: 1.05rem; color: var(--ink-soft); }
+.type .spec { font-family: var(--mono); font-size: 0.76rem; color: var(--ink-faint); }
+.scale { display: flex; flex-direction: column; gap: 0.5rem; }
+.scale div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; border-bottom: 1px dashed var(--rule); padding-bottom: 0.4rem; }
+.scale span:last-child { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-faint); white-space: nowrap; }
+
+/* ---------- Materiais ---------- */
+.materials { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
+.mat { display: flex; flex-direction: column; gap: 0.8rem; min-width: 0; }
+.mat .demo { height: 120px; border-radius: 1rem; position: relative; overflow: hidden; display: grid; place-items: center;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--aqua) 35%, var(--sky)), color-mix(in srgb, var(--coral) 25%, var(--sky))); }
+.mat .demo .pane { width: 70%; height: 60%; border-radius: 0.9rem; background: var(--glass); backdrop-filter: blur(12px); border: 1px solid var(--glass-edge); }
+.mat .demo.orb { background: var(--sky-2); }
+.mat .demo.orb::before, .mat .demo.orb::after { content: ''; position: absolute; border-radius: 50%; filter: blur(28px); }
+.mat .demo.orb::before { width: 90px; height: 90px; background: color-mix(in srgb, var(--aqua) 45%, transparent); left: 14%; top: 10%; }
+.mat .demo.orb::after { width: 70px; height: 70px; background: color-mix(in srgb, var(--coral) 35%, transparent); right: 14%; bottom: 8%; }
+.mat .demo.cursor { background: var(--sky-2); cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'><circle cx='12' cy='12' r='10' fill='none' stroke='%234ecdc4' stroke-width='2' opacity='0.8'/><circle cx='12' cy='12' r='3' fill='%23ffffff' stroke='%234ecdc4'/></svg>") 12 12, crosshair; }
+.mat .demo.cursor .hint { font-family: var(--mono); font-size: 0.72rem; color: var(--ink-faint); }
+.mat .demo.icons { background: var(--sky-2); display: flex; gap: 14px; justify-content: center; color: var(--aqua-deep); }
+.mat .demo.icons svg { width: 40px; height: 40px; }
+.mat h3 { font-size: 1.05rem; }
+.mat p { font-size: 0.9rem; color: var(--ink-soft); }
+.mat code { font-family: var(--mono); font-size: 0.74rem; color: var(--ink); background: var(--chip); border: 1px solid var(--rule); border-radius: 6px; padding: 0.1rem 0.35rem; overflow-wrap: anywhere; }
+
+/* ---------- Som & movimento ---------- */
+.motion { display: grid; grid-template-columns: 1fr 1.4fr; gap: 1.2rem; }
+.motion .glass { display: flex; flex-direction: column; gap: 0.9rem; min-width: 0; }
+.eq { display: flex; align-items: flex-end; gap: 4px; height: 44px; }
+.eq i { width: 6px; border-radius: 3px; background: var(--aqua); animation: eq 1.2s ease-in-out infinite; }
+.eq i:nth-child(2) { animation-delay: .15s } .eq i:nth-child(3) { animation-delay: .3s } .eq i:nth-child(4) { animation-delay: .45s }
+.eq i:nth-child(5) { animation-delay: .6s } .eq i:nth-child(6) { animation-delay: .75s } .eq i:nth-child(7) { animation-delay: .9s }
+@keyframes eq { 0%,100% { height: 20% } 50% { height: 100% } }
+.facts { display: grid; grid-template-columns: auto 1fr; gap: 0.45rem 1rem; font-size: 0.92rem; }
+.facts dt { font-family: var(--mono); font-size: 0.74rem; color: var(--ink-faint); padding-top: 0.15rem; }
+.facts dd { margin: 0; }
+.stagger { display: flex; gap: 10px; }
+.stagger span { flex: 1; height: 56px; border-radius: 12px; background: var(--chip); border: 1px solid var(--glass-edge); animation: rise 2.8s ease-out infinite; }
+.stagger span:nth-child(2) { animation-delay: .1s } .stagger span:nth-child(3) { animation-delay: .2s } .stagger span:nth-child(4) { animation-delay: .3s }
+@keyframes rise { 0% { transform: translateY(18px); opacity: .25 } 25%, 100% { transform: translateY(0); opacity: 1 } }
+.replay-note { font-size: 0.82rem; color: var(--ink-faint); }
+
+/* ---------- Faça / Evite ---------- */
+.rules { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; }
+.rules .glass { display: flex; flex-direction: column; gap: 0.8rem; }
+.rules h3 { font-size: 1.1rem; display: flex; align-items: center; gap: 0.5rem; }
+.rules h3 .dot { width: 10px; height: 10px; border-radius: 50%; }
+.rules ul { margin: 0; padding-left: 1.1rem; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.95rem; }
+.do .dot { background: var(--aqua); }
+.dont .dot { background: var(--coral); }
+.do li::marker { color: var(--aqua); }
+.dont li::marker { color: var(--coral); }
+
+/* ---------- Checklist ---------- */
+.checklist { display: flex; flex-direction: column; gap: 0.2rem; }
+.checklist label { display: flex; gap: 0.8rem; align-items: flex-start; padding: 0.7rem 0.2rem; border-bottom: 1px solid var(--rule); cursor: pointer; }
+.checklist label:last-child { border-bottom: 0; }
+.checklist input { accent-color: var(--aqua-deep); width: 18px; height: 18px; margin-top: 0.2rem; flex: none; }
+.checklist small { display: block; color: var(--ink-soft); font-size: 0.86rem; }
+.checklist input:checked + span { opacity: 0.55; }
+
+footer { text-align: center; color: var(--ink-faint); font-size: 0.85rem; display: flex; flex-direction: column; gap: 0.3rem; }
+footer .sig { font-family: var(--display); font-weight: 600; color: var(--ink-soft); }
+
+@media (max-width: 900px) {
+  .origins, .materials { grid-template-columns: 1fr 1fr; }
+  .palette { grid-template-columns: repeat(3, 1fr); }
+}
+@media (max-width: 680px) {
+  .hero, .type, .motion, .rules { grid-template-columns: 1fr; }
+  .origins { grid-template-columns: 1fr; }
+  .palette { grid-template-columns: 1fr 1fr; }
+  .glass { padding: 1.25rem; }
+}
+@media (max-width: 420px) {
+  .materials { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="orbs" aria-hidden="true"><span class="a"></span><span class="b"></span></div>
+
+<main class="wrap">
+
+  <!-- HERO -->
+  <header class="hero">
+    <div>
+      <span class="eyebrow">Brief visual · portfolio 2026</span>
+      <h1>Alma de console,<br><em>coração de dev.</em></h1>
+      <p class="lede">O que inspirou o portfólio e como reaproveitar isso nos próximos sites: um céu aqua claro, vidro fosco, formas arredondadas e a sensação de ligar um Wii pela primeira vez.</p>
+      <p class="quote">“Fazendo meu sonho de infância ser realidade.”</p>
+      <div class="formula" aria-label="Fórmula da estética">
+        <span class="chip">Frutiger Aero</span><span class="op">+</span>
+        <span class="chip">Nintendo Wii</span><span class="op">+</span>
+        <span class="chip">Nintendo DS</span><span class="op">=</span>
+        <span class="chip result">Aero Console</span>
+      </div>
+    </div>
+    <div class="device" aria-hidden="true">
+      <div class="screen top"><div class="bubble"></div></div>
+      <div class="hinge"></div>
+      <div class="screen bottom">
+        <div class="ch on">Experiência</div><div class="ch">Projetos</div><div class="ch">Stack</div>
+        <div class="ch">Contato</div><div class="ch">Idiomas</div><div class="ch">Som</div>
+        <span class="pointer"></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ORIGENS -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">De onde veio</span>
+      <h2>Três referências, uma memória</h2>
+      <p>Cada referência entrou no site por um motivo concreto. A coluna “o que entrou” mostra onde isso aparece no código.</p>
+    </div>
+    <div class="origins">
+      <article class="glass origin">
+        <span class="era">2004 – 2013 · estética de interface</span>
+        <h3>Frutiger Aero</h3>
+        <p>O visual otimista da era Windows Vista/7: tecnologia limpa, natureza e água.</p>
+        <ul>
+          <li>Vidro translúcido com desfoque</li>
+          <li>Céu azul, água, bolhas e brilho especular</li>
+          <li>Gradientes suaves de claro para branco</li>
+          <li>Sensação de tecnologia amigável e arejada</li>
+        </ul>
+        <p class="took"><b>O que entrou</b>Os cards de vidro (<code>blur(12px)</code>), o fundo em degradê do céu para o branco e as manchas de luz desfocadas nos cantos.</p>
+      </article>
+      <article class="glass origin">
+        <span class="era">2006 · Wii Menu &amp; Wii Shop Channel</span>
+        <h3>Nintendo Wii</h3>
+        <p>O menu de canais: branco, cinza-azulado e cantos arredondados em tudo.</p>
+        <ul>
+          <li>Grade de “canais” em cartões iguais</li>
+          <li>Cursor do Wii Remote, um anel que flutua</li>
+          <li>A música do Wii Shop tocando em loop</li>
+          <li>Tipografia redonda e muito espaço em branco</li>
+        </ul>
+        <p class="took"><b>O que entrou</b>O cursor em anel aqua, a trilha em loop com botão de mudo e as seções em grade de cartões como canais.</p>
+      </article>
+      <article class="glass origin">
+        <span class="era">2004 · portátil de duas telas</span>
+        <h3>Nintendo DS</h3>
+        <p>Um portátil de duas telas e o console da infância. É daí que vem a parte emocional do site.</p>
+        <ul>
+          <li>Duas telas: uma para mostrar, outra para tocar</li>
+          <li>Ícones de traço simples e legíveis em tela pequena</li>
+          <li>Acentos coloridos sobre base neutra</li>
+          <li>O “sonho de infância” da frase do topo</li>
+        </ul>
+        <p class="took"><b>O que entrou</b>Os ícones de traço de 2px com pontas redondas, o acento coral e os logos DS e Wii assinando o rodapé.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PALETA -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Paleta</span>
+      <h2>Céu, água e um toque de coral</h2>
+      <p>São as cores usadas no portfólio. A largura de cada amostra indica o quanto a cor aparece na tela. Clique numa amostra para copiar o hex.</p>
+    </div>
+    <div class="palette" id="palette">
+      <button class="swatch" data-hex="#E0F0FF" type="button"><span class="fill" style="background:#e0f0ff"></span><span class="meta"><span class="name">Céu Aero</span><span class="hex">#E0F0FF</span><span class="role">Fundo e degradê do topo</span></span></button>
+      <button class="swatch" data-hex="#FFFFFF" type="button"><span class="fill" style="background:#ffffff"></span><span class="meta"><span class="name">Vidro</span><span class="hex">#FFFFFF · 70%</span><span class="role">Cards e botões</span></span></button>
+      <button class="swatch" data-hex="#4ECDC4" type="button"><span class="fill" style="background:#4ecdc4"></span><span class="meta"><span class="name">Aqua Wii</span><span class="hex">#4ECDC4</span><span class="role">Acento principal, links, cursor</span></span></button>
+      <button class="swatch" data-hex="#FF6B6B" type="button"><span class="fill" style="background:#ff6b6b"></span><span class="meta"><span class="name">Coral DS</span><span class="hex">#FF6B6B</span><span class="role">Frase de destaque e orbe quente</span></span></button>
+      <button class="swatch" data-hex="#1E293B" type="button"><span class="fill" style="background:#1e293b"></span><span class="meta"><span class="name">Tinta</span><span class="hex">#1E293B</span><span class="role">Títulos e texto</span></span></button>
+    </div>
+    <div class="ratio" aria-label="Proporção aproximada de uso das cores">
+      <span style="flex:50;background:#e0f0ff"></span>
+      <span style="flex:28;background:#ffffff"></span>
+      <span style="flex:10;background:#1e293b"></span>
+      <span style="flex:8;background:#4ecdc4"></span>
+      <span style="flex:4;background:#ff6b6b"></span>
+    </div>
+    <p class="ratio-note">Proporção aproximada: 50% céu, 28% vidro, 10% tinta, 8% aqua, 4% coral. Os textos secundários usam o cinza-azulado <code style="font-family:var(--mono)">#64748B</code>.</p>
+  </section>
+
+  <!-- TIPOGRAFIA -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Tipografia</span>
+      <h2>Tudo arredondado, nada pontudo</h2>
+      <p>As duas fontes têm terminais redondos, como os botões do menu do Wii. Estão instaladas pelo <code style="font-family:var(--mono)">@fontsource</code>.</p>
+    </div>
+    <div class="type">
+      <div class="glass">
+        <span class="spec">Quicksand · 700 · títulos, nome, cargo</span>
+        <div class="specimen-q">Paulo Marcelo</div>
+        <div class="scale">
+          <div><span style="font-family:'Quicksand';font-weight:700;font-size:1.8rem">Seção</span><span>1.8rem · 700</span></div>
+          <div><span style="font-family:'Quicksand';font-size:1.3rem;color:var(--aqua-deep);letter-spacing:2px">Fullstack Developer</span><span>1.5rem · +2px</span></div>
+          <div><span style="font-family:'Quicksand';font-weight:600;font-style:italic;color:var(--coral)">Frase em itálico</span><span>1.3rem · 600</span></div>
+        </div>
+      </div>
+      <div class="glass">
+        <span class="spec">Nunito · 400/700 · texto corrido e listas</span>
+        <p class="specimen-n">Reduzi erros de submissão em 60% implementando validações no front e back. Construí dashboards analíticos com React e Recharts em tempo real.</p>
+        <div class="scale">
+          <div><span>Texto de card</span><span>0.95rem · 1.5</span></div>
+          <div><span style="font-size:0.85rem;color:var(--ink-soft)">Empresa · período</span><span>0.85rem · slate</span></div>
+          <div><span style="font-size:0.85rem;color:var(--ink-faint)">Também instaladas: Comfortaa, Orbitron</span><span>reserva</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MATERIAIS -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Materiais</span>
+      <h2>Os quatro ingredientes da interface</h2>
+      <p>Com estas quatro peças já dá para montar uma página nova no mesmo espírito.</p>
+    </div>
+    <div class="materials">
+      <div class="glass mat">
+        <div class="demo"><div class="pane"></div></div>
+        <h3>Vidro fosco</h3>
+        <p>Branco a 70%, desfoque, borda branca de 1px e sombra leve.</p>
+        <code>rgba(255,255,255,.7) · blur(12px) · radius 1.5rem</code>
+      </div>
+      <div class="glass mat">
+        <div class="demo orb"></div>
+        <h3>Orbes de luz</h3>
+        <p>Dois círculos grandes e desfocados, fixos nos cantos: aqua em cima, coral embaixo.</p>
+        <code>blur(80px) · opacidade 8–12%</code>
+      </div>
+      <div class="glass mat">
+        <div class="demo cursor"><span class="hint">passe o mouse aqui</span></div>
+        <h3>Cursor Wii</h3>
+        <p>Anel aqua com um ponto branco no centro. Só aparece em dispositivos com mouse.</p>
+        <code>@media (pointer: fine)</code>
+      </div>
+      <div class="glass mat">
+        <div class="demo icons" aria-hidden="true">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="36" height="24" rx="8"/><circle cx="16" cy="26" r="3"/><circle cx="32" cy="26" r="3"/><path d="M24 18v-4"/></svg>
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="10" y="4" width="28" height="40" rx="4"/><circle cx="24" cy="34" r="2"/><path d="M18 8h12"/></svg>
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="10" width="36" height="28" rx="6"/><circle cx="24" cy="20" r="4"/><path d="M16 34l8-6 8 6"/><path d="M12 14l4 4M36 14l-4 4"/></svg>
+        </div>
+        <h3>Ícones de traço</h3>
+        <p>SVG próprio num grid de 48px, traço de 2px e cantos arredondados, sempre em aqua.</p>
+        <code>stroke-width 2 · linecap round</code>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOM & MOVIMENTO -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Som e movimento</span>
+      <h2>Calmo como uma loja do Wii</h2>
+      <p>O movimento é lento e suave, como nos menus de console. Nada aparece de repente.</p>
+    </div>
+    <div class="motion">
+      <div class="glass">
+        <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h3>Trilha sonora</h3>
+        <dl class="facts">
+          <dt>arquivo</dt><dd>Música do Wii Shop, MP3 comprimido (1,5 MB)</dd>
+          <dt>volume</dt><dd>25%, em loop</dd>
+          <dt>início</dt><dd>No primeiro clique, tecla ou toque, por causa da regra de autoplay dos navegadores</dd>
+          <dt>controle</dt><dd>Botão de mudo flutuante de vidro no canto inferior direito</dd>
+        </dl>
+      </div>
+      <div class="glass">
+        <div class="stagger" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <h3>Entrada dos cards</h3>
+        <dl class="facts">
+          <dt>hero</dt><dd>Sobe 30px e aparece em 0.8s, easeOut</dd>
+          <dt>cards</dt><dd>Sobem 40px em 0.5s, com 0.1s de atraso entre um e outro</dd>
+          <dt>scroll</dt><dd>O degradê do fundo desliza 20% em paralaxe</dd>
+          <dt>hover</dt><dd>A sombra do card cresce e o botão aumenta para 1.05</dd>
+        </dl>
+        <p class="replay-note">Tudo feito com Framer Motion, animando uma vez só (<code style="font-family:var(--mono)">viewport once</code>).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAÇA / EVITE -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Regras da casa</span>
+      <h2>Para o próximo site</h2>
+    </div>
+    <div class="rules">
+      <div class="glass do">
+        <h3><span class="dot"></span>Faça</h3>
+        <ul>
+          <li>Comece pelo céu: fundo claro em degradê e só depois o vidro por cima.</li>
+          <li>Use um acento frio (aqua) para ações e um quente (coral) só para emoção.</li>
+          <li>Arredonde tudo: cards, pills, botões e até as pontas dos ícones.</li>
+          <li>Deixe espaço em branco sobrando, como no menu do Wii.</li>
+          <li>Coloque um detalhe pessoal de console: um som, um cursor ou um logo no rodapé.</li>
+          <li>No celular, troque o blur por vidro mais opaco (85%) para economizar GPU.</li>
+        </ul>
+      </div>
+      <div class="glass dont">
+        <h3><span class="dot"></span>Evite</h3>
+        <ul>
+          <li>Fundo escuro com neon. Isso é estética gamer, não Aero.</li>
+          <li>Cantos retos e sombras duras.</li>
+          <li>Mais de dois acentos de cor na mesma tela.</li>
+          <li>Animações rápidas ou que repetem a cada scroll.</li>
+          <li>Som que toca alto ou sem botão de mudo.</li>
+          <li>Blur pesado em muitos elementos de uma vez, que trava celulares fracos.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section>
+    <div class="sec-head">
+      <span class="eyebrow">Checklist</span>
+      <h2>Antes de publicar</h2>
+      <p>Marque conforme for aplicando. As marcações ficam salvas só neste navegador.</p>
+    </div>
+    <div class="glass checklist" id="checklist">
+      <label for="c1"><input type="checkbox" id="c1"><span>Paleta de céu, vidro e tinta definida<small>Um acento principal e no máximo um secundário.</small></span></label>
+      <label for="c2"><input type="checkbox" id="c2"><span>Fontes redondas carregadas<small>Quicksand para títulos, Nunito para texto, com fallback sans-serif.</small></span></label>
+      <label for="c3"><input type="checkbox" id="c3"><span>Cards de vidro com blur e versão opaca no celular</span></label>
+      <label for="c4"><input type="checkbox" id="c4"><span>Orbes de luz fixos e com <code style="font-family:var(--mono)">pointer-events: none</code></span></label>
+      <label for="c5"><input type="checkbox" id="c5"><span>Entradas suaves que animam uma vez só<small>E respeitam <code style="font-family:var(--mono)">prefers-reduced-motion</code>.</small></span></label>
+      <label for="c6"><input type="checkbox" id="c6"><span>Detalhe de console presente<small>Cursor, som com botão de mudo ou assinatura no rodapé.</small></span></label>
+      <label for="c7"><input type="checkbox" id="c7"><span>Textos traduzidos para PT, ES e EN pelo idioma do navegador</span></label>
+    </div>
+  </section>
+
+  <footer>
+    <span class="sig">com alma de console e coração de dev</span>
+    <span>Brief do portfólio de Paulo Marcelo Moreno Pacheco · React, Styled-Components, Framer Motion</span>
+  </footer>
+</main>
+
+<script>
+  // Copiar hex das amostras
+  document.querySelectorAll('.swatch').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var hex = btn.dataset.hex;
+      var label = btn.querySelector('.hex');
+      var original = label.textContent;
+      var done = function (msg) {
+        label.textContent = msg;
+        btn.classList.add('copied');
+        setTimeout(function () { label.textContent = original; btn.classList.remove('copied'); }, 1400);
+      };
+      try {
+        navigator.clipboard.writeText(hex).then(function () { done('Copiado: ' + hex); }, function () { done(hex); });
+      } catch (e) { done(hex); }
+    });
+  });
+
+  // Checklist lembrada por navegador
+  var KEY = 'aero-brief-checklist';
+  var saved = {};
+  try { saved = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) {}
+  document.querySelectorAll('#checklist input').forEach(function (box) {
+    box.checked = !!saved[box.id];
+    box.addEventListener('change', function () {
+      saved[box.id] = box.checked;
+      try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch (e) {}
+    });
+  });
+</script>
+
+</body></html>

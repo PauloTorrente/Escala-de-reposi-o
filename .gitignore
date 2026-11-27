@@ -1,0 +1,6 @@
+node_modules
+dist
+.vercel
+*.local
+# planilhas com dados pessoais não vão para o repositório
+*.xlsx
