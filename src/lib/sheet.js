@@ -44,13 +44,11 @@ export function sheetModel(monthKey, state, rows) {
     else if (r.single) lines.push({ ...base, type: 'single' })
     else lines.push({ ...base, type: 'work' })
   }
-  // numera as semanas (pra quebrar a pagina) e alterna as cores dos dias
+  // numera as semanas (pra quebrar a pagina)
   let semana = 0
-  let dia = 0
   for (const l of lines) {
     l.week = semana
     if (l.type === 'weekend') semana++
-    else l.zebra = dia++ % 2 === 1
   }
   // a 4ª semana comeca no verso da folha
   const virar = lines.find((l) => l.week === 3 && l.type !== 'weekend')

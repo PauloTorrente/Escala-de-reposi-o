@@ -172,7 +172,7 @@ export function SchedulePanel({ state, rows, update, done, stats, goTo, onOpen, 
               </thead>
               <tbody>
                 {model.lines.map((l) => {
-                  const extra = `${l.zebra ? ' zebra' : ''}${l.pageBreak ? ' page-break' : ''}`
+                  const extra = l.pageBreak ? ' page-break' : ''
                   if (l.type === 'weekend') {
                     return <tr key={l.key} className="weekend"><td colSpan={4}>{l.text}</td></tr>
                   }

@@ -12,7 +12,6 @@ const COR = {
   feriado: 'FFFDF1E4',
   feriadoTexto: 'FF9A5A14',
   reduzida: 'FFF0EBFF',
-  zebra: 'FFF8F5FF',
   cinza: 'FF6B6485',
 }
 const FONTE = 'Calibri'
@@ -119,7 +118,6 @@ export function buildYearWorkbook(state, ExcelJS) {
           }
         }
       }
-      if (!cor && l.zebra) cor = COR.zebra
       for (let c = 1; c <= 4; c++) {
         const cell = row.getCell(c)
         cell.border = bordas

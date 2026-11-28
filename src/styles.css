@@ -410,8 +410,6 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px v
   .ledger { min-width: 0; font-size: 12pt; }
   .ledger th { padding: 7pt 10pt; font-size: 9.5pt; color: var(--accent); background: var(--accent-soft); border-bottom: 1px solid var(--line-strong); }
   .ledger td { padding: 6pt 10pt; border-bottom: 1px solid var(--line); }
-  /* dias em cores alternadas, bem de leve */
-  .ledger tr.zebra td { background: #f8f5ff; }
   /* 3 semanas na frente, o resto no verso */
   .ledger tr.page-break { break-before: page; }
   .ledger thead { display: table-header-group; }
