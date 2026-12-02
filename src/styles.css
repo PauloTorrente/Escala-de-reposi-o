@@ -405,11 +405,13 @@ input:focus, select:focus { border-color: var(--accent); box-shadow: 0 0 0 3px v
 
   /* tabela */
   .table-wrap { border: 0; border-radius: 0; overflow: visible; }
-  .ledger { border: 1px solid var(--line-strong); }
+  /* linhas de 2px: com 1px a impressora sumia com algumas linhas ao reduzir a pagina */
+  .ledger { border: 2px solid #cfc4ea; border-collapse: separate; border-spacing: 0; }
   .ledger th, .ledger td { border-left: 0; border-right: 0; }
   .ledger { min-width: 0; font-size: 12pt; }
-  .ledger th { padding: 7pt 10pt; font-size: 9.5pt; color: var(--accent); background: var(--accent-soft); border-bottom: 1px solid var(--line-strong); }
-  .ledger td { padding: 6pt 10pt; border-bottom: 1px solid var(--line); }
+  .ledger th { padding: 7pt 10pt; font-size: 9.5pt; color: var(--accent); background: var(--accent-soft); border-bottom: 2px solid #cfc4ea; }
+  .ledger td { padding: 6pt 10pt; border-bottom: 2px solid #e3dcf3; }
+  .ledger tr:last-child td { border-bottom: 0; }
   /* 3 semanas na frente, o resto no verso */
   .ledger tr.page-break { break-before: page; }
   .ledger thead { display: table-header-group; }
